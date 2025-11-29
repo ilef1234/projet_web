@@ -1,0 +1,112 @@
+/* ================================
+   FICHIER : style/parcours.css
+   Page "Mon Parcours Académique"
+   ================================ */
+
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+/* ---- PAGE SPECIFIQUE ---- */
+.parcours-page {
+    margin-top: 20px;
+    padding: 0 40px;
+    min-height: calc(100vh - 60px);
+    box-sizing: border-box;
+}
+
+/* ---- TITRE DE SECTION ---- */
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+    text-shadow: none;
+    letter-spacing: 1px;
+}
+
+/* ---- STYLE DE LA GRILLE DE CARTES ---- */
+.timeline-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ---- CARTE PARCOURS ---- */
+.parcours-card {
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    min-height: 200px;
+    overflow: hidden;
+}
+
+/* ---- CONTENU DE LA CARTE ---- */
+.card-content {
+    padding: 30px;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-type {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(16, 120, 224);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.card-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.card-content p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.card-period {
+    font-size: 14px;
+    font-style: italic;
+    color: #999;
+}
+
+/* ---- IMAGE ---- */
+.card-image {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f0f5;
+    padding: 10px;
+}
+
+.card-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* ---- ALTERNANCE (1 gauche / 1 droite) ---- */
+.parcours-card:nth-child(even) {
+    flex-direction: row-reverse;
+}

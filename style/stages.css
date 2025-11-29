@@ -1,0 +1,250 @@
+/* ================================
+   FICHIER : style/stages.css
+   Page "Mes Stages"
+   ================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f4f8 0%, #e8ecf1 100%);
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ================================
+   PAGE STAGES
+   ================================ */
+
+.stages-page {
+    margin-top: 20px;
+    padding: 0 40px 60px;
+    min-height: calc(100vh - 60px);
+    box-sizing: border-box;
+}
+
+/* ================================
+   TITRE PRINCIPAL
+   ================================ */
+
+.section-title {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+    color: #333;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* ================================
+   CONTAINER DES STAGES
+   ================================ */
+
+.stages-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* ================================
+   CARTE DE STAGE
+   ================================ */
+
+.stage-card {
+    background: white;
+    border-radius: 16px;
+    padding: 35px;
+   
+}
+
+
+.stage-card.featured {
+    border-left-width: 8px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fffe 100%);
+}
+
+/* ================================
+   HEADER DE STAGE
+   ================================ */
+
+.stage-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.stage-title-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.stage-title {
+    font-size: 28px;
+    color: #333;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.badge-featured {
+    display: inline-block;
+    background: linear-gradient(135deg, rgb(13, 138, 234), #5db899);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stage-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.stage-date i {
+    color: rgb(13, 138, 234);
+    font-size: 16px;
+}
+
+.stage-company {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: rgb(13, 138, 234);
+    font-weight: 600;
+}
+
+.stage-company i {
+    font-size: 20px;
+}
+
+/* ================================
+   CONTENU DU STAGE
+   ================================ */
+
+.stage-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.stage-content h4 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stage-content h4 i {
+    color: rgb(13, 138, 234);
+    font-size: 20px;
+}
+
+.stage-description p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* ================================
+   MISSIONS ET RÉALISATIONS
+   ================================ */
+
+.stage-missions ul,
+.stage-achievements ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.stage-missions li,
+.stage-achievements li {
+    padding: 10px 0 10px 28px;
+    color: #666;
+    line-height: 1.7;
+    font-size: 15px;
+    position: relative;
+}
+
+.stage-missions li::before,
+.stage-achievements li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: rgb(13, 138, 234);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.stage-missions li strong {
+    color: #333;
+    font-weight: 600;
+}
+
+/* ================================
+   TECHNOLOGIES
+   ================================ */
+
+.stage-technologies {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.tech-tag {
+    display: inline-block;
+    background: white;
+    color: rgb(13, 138, 234);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 2px solid rgb(13, 138, 234);
+    cursor: default;
+}
+
+.stage-card {
+    animation: fadeInUp 0.6s ease-out backwards;
+}
+
+.stage-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.stage-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.stage-card:nth-child(3) {
+    animation-delay: 0.3s;
+}

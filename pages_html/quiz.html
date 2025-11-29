@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Quiz sur CSS - Testez vos connaissances"
+    />
+    <title>Quiz CSS - Ilef Hachicha</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style/quiz.css" />
+    <link rel="stylesheet" href="../style/nav.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Ilef Hachicha</h1>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="manifestations.html">Manifestations</a></li>
+          <li><a href="matieres.html">Matières</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li>
+            <a href="quiz.html" class="active" aria-current="page">Quizz</a>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">IIT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="quiz-page">
+      <div class="container">
+        <h2 class="section-title">
+          <i class="bi bi-question-circle"></i>
+          Quiz CSS & JavaScript
+        </h2>
+
+        <div class="quiz-container">
+          <form id="quiz-form">
+            <!-- Question 1 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 1/10</h3>
+              <p class="question-text">
+                Quelle propriété CSS est utilisée pour créer un dégradé de fond
+                comme dans ce portfolio ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q1" value="a" />
+                  <span class="option-text">background-color</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q1" value="b" />
+                  <span class="option-text">background-gradient</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q1" value="c" />
+                  <span class="option-text">background-image</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q1" value="d" />
+                  <span class="option-text">linear-gradient</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 2/10</h3>
+              <p class="question-text">
+                Quelle propriété CSS permet de créer l'effet d'ombre sur les
+                cartes du portfolio ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q2" value="a" />
+                  <span class="option-text">text-shadow</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q2" value="b" />
+                  <span class="option-text">box-shadow</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q2" value="c" />
+                  <span class="option-text">drop-shadow</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q2" value="d" />
+                  <span class="option-text">shadow-effect</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 3/10</h3>
+              <p class="question-text">
+                Quelle propriété CSS permet de rendre un élément invisible tout
+                en conservant son espace ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q3" value="a" />
+                  <span class="option-text">display: none</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q3" value="b" />
+                  <span class="option-text">visibility: hidden</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q3" value="c" />
+                  <span class="option-text">opacity: 0</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q3" value="d" />
+                  <span class="option-text">hidden: true</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 4/10</h3>
+              <p class="question-text">
+                Quelle propriété CSS est utilisée pour l'effet de survol sur les
+                boutons ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q4" value="a" />
+                  <span class="option-text">:active</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q4" value="b" />
+                  <span class="option-text">:focus</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q4" value="c" />
+                  <span class="option-text">:hover</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q4" value="d" />
+                  <span class="option-text">:selected</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 5/10</h3>
+              <p class="question-text">
+                Quelle propriété permet de créer l'effet de bordure arrondie sur
+                les cartes ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q5" value="a" />
+                  <span class="option-text">border-style</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q5" value="b" />
+                  <span class="option-text">border-curve</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q5" value="c" />
+                  <span class="option-text">border-radius</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q5" value="d" />
+                  <span class="option-text">corner-radius</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 6/10</h3>
+              <p class="question-text">
+                Comment est centré le titre principal de chaque page ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q6" value="a" />
+                  <span class="option-text">text-align: center</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q6" value="b" />
+                  <span class="option-text">margin: auto</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q6" value="c" />
+                  <span class="option-text">position: center</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q6" value="d" />
+                  <span class="option-text">align: middle</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 7 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 7/10</h3>
+              <p class="question-text">
+                Quelle méthode JavaScript est utilisée pour sélectionner un
+                élément par son ID ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q7" value="a" />
+                  <span class="option-text">document.querySelector()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q7" value="b" />
+                  <span class="option-text">document.getElementById()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q7" value="c" />
+                  <span class="option-text">document.getElementByClass()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q7" value="d" />
+                  <span class="option-text">document.findElement()</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 8/10</h3>
+              <p class="question-text">
+                Comment ajoute-t-on un écouteur d'événement en JavaScript pour
+                le clic sur un bouton ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q8" value="a" />
+                  <span class="option-text">button.onClick()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q8" value="b" />
+                  <span class="option-text">button.addEvent('click')</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q8" value="c" />
+                  <span class="option-text"
+                    >button.addEventListener('click')</span
+                  >
+                </label>
+                <label class="option">
+                  <input type="radio" name="q8" value="d" />
+                  <span class="option-text">button.attachEvent('click')</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 9/10</h3>
+              <p class="question-text">
+                Quelle propriété CSS permet de créer un effet de superposition
+                avec transparence ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q9" value="a" />
+                  <span class="option-text">background-color</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q9" value="b" />
+                  <span class="option-text">opacity</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q9" value="c" />
+                  <span class="option-text">transparency</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q9" value="d" />
+                  <span class="option-text">overlay</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Question 10 -->
+            <div class="question-card">
+              <h3 class="question-title">Question 10/10</h3>
+              <p class="question-text">
+                Comment empêche-t-on le comportement par défaut d'un formulaire
+                en JavaScript ?
+              </p>
+              <div class="options-container">
+                <label class="option">
+                  <input type="radio" name="q10" value="a" />
+                  <span class="option-text">event.stop()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q10" value="b" />
+                  <span class="option-text">event.preventDefault()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q10" value="c" />
+                  <span class="option-text">event.cancel()</span>
+                </label>
+                <label class="option">
+                  <input type="radio" name="q10" value="d" />
+                  <span class="option-text">event.block()</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="quiz-actions">
+              <button type="submit" class="submit-btn">
+                <i class="bi bi-check-circle"></i>
+                Valider le quiz
+              </button>
+            </div>
+          </form>
+
+          <!-- Résultats du quiz - SIMPLIFIÉ -->
+          <div id="results" class="results-container" style="display: none">
+            <div class="score-simple" id="score-simple"></div>
+            <div class="results-actions">
+              <button id="retry-btn" class="retry-btn">
+                <i class="bi bi-arrow-clockwise"></i>
+                Recommencer le quiz
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+<script src="../js/quiz.js" defer></script>
+
+  </body>
+</html>

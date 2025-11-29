@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Manifestations scientifiques et événements - Ilef Hachicha"
+    />
+    <title>Manifestations - Ilef Hachicha</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../style/manifestations.css" />
+    <link rel="stylesheet" href="../style/nav.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Ilef Hachicha</h1>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li>
+            <a href="manifestations.html" class="active" aria-current="page"
+              >Manifestations</a
+            >
+          </li>
+          <li><a href="matieres.html">Matières</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html">Quizz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">IIT</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="manifestations-page">
+      <div class="container py-5">
+        <h2 class="section-title text-center mb-5">
+          <i class="bi bi-calendar-event"></i>
+          Manifestations & Événements
+        </h2>
+
+        <!-- Tous les éléments dans une seule section -->
+        <section class="mb-5">
+          <div class="row g-4">
+            <!-- Titre Formations centré -->
+            <div class="col-lg-8 col-md-12">
+              <h3 class="category-title text-center mb-4">
+                <i class="bi bi-book"></i> Formations
+              </h3>
+            </div>
+
+            <!-- Titre Clubs & Associations -->
+            <div class="col-lg-4 col-md-12">
+              <h3 class="category-title mb-4">
+                <i class="bi bi-people-fill"></i> Clubs & Associations
+              </h3>
+            </div>
+
+            <!-- Formation Spring Boot -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card event-card h-100 shadow-sm">
+                <div class="card-img-wrapper">
+                  <img
+                    src="../images/spring.jpeg"
+                    class="card-img-top"
+                    alt="Séminaire développement"
+                  />
+                  <span class="event-badge badge bg-success">2023</span>
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title">
+                    <i class="bi bi-code-square"></i>
+                    Formation Spring Boot & Microservices
+                  </h5>
+                  <p class="event-date">
+                    <i class="bi bi-calendar3"></i> Février 2024
+                  </p>
+                  <p class="event-location">
+                    <i class="bi bi-geo-alt"></i> CLINISYS Sfax
+                  </p>
+                  <p class="card-text">
+                    Formation organisé par CLINISYS sur l'architecture
+                    microservices avec Spring Boot. Apprentissage des bonnes
+                    pratiques de développement et des patterns d'architecture
+                    moderne.
+                  </p>
+        
+                </div>
+              </div>
+            </div>
+
+            <!-- Formation Vue.js -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card event-card h-100 shadow-sm">
+                <div class="card-img-wrapper">
+                  <img
+                    src="../images/vue.jpeg"
+                    class="card-img-top"
+                    alt="Workshop Vue.js"
+                  />
+                  <span class="event-badge badge bg-success">2024</span>
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title">
+                    <i class="bi bi-layer-forward"></i>
+                    Formation Vue.js 3
+                  </h5>
+                  <p class="event-date">
+                    <i class="bi bi-calendar3"></i> Aout 2023
+                  </p>
+                  <p class="event-location">
+                    <i class="bi bi-geo-alt"></i> En ligne
+                  </p>
+                  <p class="card-text">
+                    Une formation en ligne sur les nouveautés de Vue.js 3,
+                    Composition API et développement d'applications web
+                    modernes.
+                  </p>
+                
+                </div>
+              </div>
+            </div>
+
+            <!-- Club MTC -->
+            <div class="col-lg-4 col-md-12">
+              <div class="card event-card event-card-featured h-100 shadow">
+                <div class="card-img-wrapper">
+                  <img
+                    src="../images/mtc.jpeg"
+                    class="card-img-top"
+                    alt="Club MTC"
+                  />
+                  <span class="event-badge badge bg-primary">Actif</span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title">
+                    <i class="bi bi-microsoft"></i>
+                    Microsoft Technology Club (MTC)
+                  </h4>
+                  <p class="event-date">
+                    <i class="bi bi-calendar3"></i> 2023
+                  </p>
+                  <p class="event-location">
+                    <i class="bi bi-geo-alt"></i> ISET Sfax
+                  </p>
+                  <p class="card-text">
+                    Membre actif du club MTC, participant à l'organisation
+                    d'événements techniques et sessions de partage de
+                    connaissances.
+                  </p>
+                 
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

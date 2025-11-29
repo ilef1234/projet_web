@@ -1,0 +1,83 @@
+/* ================================
+   FICHIER : style/index.css
+   Page d'accueil (index.html)
+   ================================ */
+
+body {
+    background-image: url("../images/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: black;
+    min-height: 100vh;
+}
+
+/* ---- MAIN ---- */
+main {
+    text-align: center;
+    margin-top: 100px;
+    width: 100%;
+    padding: 0;
+}
+
+/* ---- SECTION D'ACCUEIL ---- */
+.section1 {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 55vw;
+    margin: 0 auto;
+}
+
+.section1 h2 {
+    font-size: 52px;
+    color: rgb(0, 0, 0);
+    text-shadow: 0 0 15px rgba(0, 0, 0, 1);
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.section1 p {
+    font-size: 19px;
+    color: black;
+    max-width: 100%;
+    margin: 0 auto;
+    line-height: 1.7;
+    word-wrap: break-word;
+    overflow: hidden;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* ---- LIENS SOCIAUX ---- */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.social-link-item {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.social-icon {
+    font-size: 40px;
+    margin-right: 8px;
+    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+    transition: all 0.3s ease-in-out;
+}
+
+.social-link-item:hover {
+    color: rgb(33, 32, 35);
+    transform: scale(1.05);
+}
